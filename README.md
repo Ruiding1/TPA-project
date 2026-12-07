@@ -29,4 +29,4 @@ Figures and numerical results correspond to the paper. The efficiency comparison
 
 ## Availability
 
-The paper, poster, and project-page assets are publicly available. The implementation, synthetic datasets, and raw evaluation records remain private.
+The paper, poster, [implementation](https://github.com/Ruiding1/TPA), and [per-encoder evaluation logs](https://github.com/Ruiding1/TPA/tree/main/artifacts/imagenet100_single_evaluation) are available. Synthetic-image checkpoints are held separately.
