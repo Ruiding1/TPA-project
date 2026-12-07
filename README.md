@@ -29,4 +29,4 @@ Figures and numerical results correspond to the paper. The efficiency comparison
 
 ## Availability
 
-The [paper](assets/TPA-paper.pdf), [poster](assets/TPA-poster.pdf), and [four ImageNet-100 checkpoint archives](https://drive.google.com/drive/folders/1liTua8Asy25YxueNk_uoQG6vvm5aCSse) are available from the project page.
+The [paper](assets/TPA-paper.pdf), [poster](assets/TPA-poster.pdf), and three ImageNet-100 checkpoint archives ([TPA-C](https://drive.google.com/file/d/1MmbKtrXxiNUiwbGssBU6PUuqgMTRESOp/view) · [TPA-CD](https://drive.google.com/file/d/18Zvzol2y6qoZSwAma1rjDH4erxr1vHjl/view) · [TPA-CDM](https://drive.google.com/file/d/14LQaE-aGuEJ956_0qodxyrwo2BjNObrG/view)) are available from the project page.
