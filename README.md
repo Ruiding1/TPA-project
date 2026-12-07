@@ -29,4 +29,4 @@ Figures and numerical results correspond to the paper. The efficiency comparison
 
 ## Availability
 
-The paper, poster, [implementation](https://github.com/Ruiding1/TPA), and [per-encoder evaluation logs](https://github.com/Ruiding1/TPA/tree/main/artifacts/imagenet100_single_evaluation) are available. Synthetic-image checkpoints are held separately.
+The [paper](assets/TPA-paper.pdf), [poster](assets/TPA-poster.pdf), and [four ImageNet-100 checkpoint archives](https://drive.google.com/drive/folders/1liTua8Asy25YxueNk_uoQG6vvm5aCSse) are available from the project page.
